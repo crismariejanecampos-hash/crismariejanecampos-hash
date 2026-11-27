@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Crismarie 👋
 
-<!--
-**crismariejanecampos-hash/crismariejanecampos-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner exploring GitHub and building my portfolio.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Git & GitHub basics 
+- ## 🛠️ Skills & Tools
+- **Languages:** HTML, CSS, JavaScript, Python / Java *(edit to match yours)*
+- **Databases:** MySQL, Basic SQL & ERD Design
+- **Tools & Platforms:** Git, GitHub, VS Code, Linux / Windows basics
+- **Core Strengths:** Troubleshooting, basic web/app building, and fast learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning & Next Up
+- Organizing and uploading my website project to GitHub
+- [about business website]
+
+
+## 📫 How to Reach Me
+- crismariejane.campos@nmsc.edu.ph
